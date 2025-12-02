@@ -1,0 +1,17 @@
+color=input ("tell me ... do you like blue color... dark blue? Yes/No \n")
+if color.lower( ) == "yes":
+	print ("so am I")
+elif color.lower( ) == "no":
+	col = input  ("so what is your favourite color?\n")
+	if col.lower( ) == "orange":
+		print ("I donot like this color..")
+	elif col.lower( ) == "purple":
+		print ("I like it")
+	elif col.lower( ) == "light blue":
+		print ("like it")
+	elif col.lower( ) == "red":
+		print ("wow")
+	else:
+			print ("not my favourite")
+else:
+	print ("wrong")
